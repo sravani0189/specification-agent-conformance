@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local backups
+backups/
+*.tar.gz
+*.zip
+
+# Large downloaded research materials
+data/agent_trajectories/
+data/verification_repos/
+data/verification_worktrees/
+data/swebench_experiments/
+
+# Temporary files
+*.log
+*.tmp

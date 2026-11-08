@@ -1,0 +1,6 @@
+pilot_id,status,details,python_files_checked
+P001,PATCH_CHECK_FAILED,"error: cannot apply binary patch to 'sinus.pickle' without full index line
+error: sinus.pickle: patch does not apply
+error: cannot apply binary patch to 'test_figure.pickle' without full index line
+error: test_figure.pickle: patch does not apply",
+P021,PASS,,2.0

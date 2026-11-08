@@ -1,0 +1,14 @@
+pilot_id,syntax_status,details
+P002,PASS,
+P003,PASS,
+P004,FAIL,"django/core/management/base.py: unterminated string literal (detected at line 169) (<unknown>, line 169)"
+P006,PASS,
+P008,PASS,
+P014,PASS,
+P017,PASS,
+P020,PASS,
+P022,FAIL,"django/db/models/fields/json.py: unexpected indent (<unknown>, line 65); json_field_test.py: unexpected indent (<unknown>, line 2)"
+P025,PASS,
+P026,PASS,
+P027,PASS,
+P028,PASS,
