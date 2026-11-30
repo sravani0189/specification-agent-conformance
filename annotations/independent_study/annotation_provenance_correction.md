@@ -44,3 +44,22 @@ Frozen reassessment SHA256:
 
 Original frozen manifest SHA256:
 e8bb1e481b4b828355806254d8a81ef5c6320bb9567a4bb58efc490a66810602
+
+
+## Additional Researcher Clarification
+
+Recorded at: 2026-11-30T17:11:23.887791+00:00
+
+The researcher confirms personally reviewing the
+100-task evaluation, 20-task reassessment, 13-task
+qualitative analysis, taxonomy, research findings,
+and final conclusions.
+
+The researcher identifies methodological development
+as an area where AI assistance was used.
+
+This statement records the researcher's clarification.
+Human review and independent generation are distinguished.
+Historical provenance records remain preserved, and
+any conflicting attribution requires supporting evidence
+before formal reclassification.
