@@ -43,7 +43,7 @@ Additional assessment dimensions include:
 
 The study combines requirements assessment, source-code inspection, patch verification, behavioral testing, statistical analysis, and benchmark comparison.
 
-The researcher evaluates original developer requirements and submitted agent patches using established annotation guidelines, supported by AI-assisted analysis and available verification evidence.
+
 
 Implementation conformance is assessed independently of benchmark resolution.
 
